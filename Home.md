@@ -1,6 +1,6 @@
 ## Links
 
-- [Tutorial Video](https://youtube.com/c/zigurous?sub_confirmation=1)
+- [Tutorial Video](https://youtu.be/QvdEBjqw0a8)
 - [Source Code](https://github.com/zigurous/unity-centipede-tutorial)
 - [Discord](https://discord.gg/DdYyWVb)
 
