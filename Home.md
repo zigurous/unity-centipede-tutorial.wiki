@@ -6,4 +6,4 @@
 
 ## FAQs
 
-No questions have been asked yet.
+No questions have been added yet.
